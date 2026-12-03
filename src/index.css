@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b0e13;
+  --surface: #12161f;
+  --surface-elevated: #181d28;
+  --border: #232936;
+  --text-primary: #edf1f7;
+  --text-muted: #8b95a7;
+  --accent: #c8f542;
+}
+
+@layer base {
+  body {
+    font-family: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg);
+    color: var(--text-primary);
+  }
+
+  .font-mono,
+  .tabular-nums {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #0b0e13;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #232936;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #363f52;
+  }
+}

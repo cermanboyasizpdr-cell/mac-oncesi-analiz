@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: mac-oncesi-analiz
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: PUBLIC_WEB_MODE
+        value: "1"
+      - key: ADMIN_SECRET
+        generateValue: true
+      - key: MAC_ONCESI_DATA_DIR
+        value: /app/data

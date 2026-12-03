@@ -1,0 +1,16 @@
+node_modules/
+dist/
+references/
+backend/.venv/
+backend/data/
+backend/__pycache__/
+backend/**/__pycache__/
+.pytest_cache/
+backend/.pytest_cache/
+.env
+src-tauri/target/
+*.db
+*.db-wal
+*.db-shm
+*.zip
+*.tsbuildinfo
